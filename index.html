@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiszzy Web Designs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION MENU -->
+    <nav>
+        <a href="#home" class="logo">Wiszzy Web Designs</a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <header id="home">
+        <h1>Welcome to Wiszzy Web Designs!</h1>
+        <p>Professional Websites That Help Your Business Grow.</p>
+        <a href="#contact" class="hero-button">Get Started</a>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About Us</h2>
+
+        <img src="images/image.webp" alt="Wiszzy Web Designs team">
+
+        <p>
+            Wiszzy Web Designs helps businesses build beautiful,
+            modern and professional websites. We are passionate
+            about helping businesses grow online.
+        </p>
+
+        <p>
+            We create beautiful and professional websites
+            for businesses.
+        </p>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <h3>Website Design</h3>
+                <p>Beautiful and modern websites for your business.</p>
+                <a href="#contact" class="service-button">Get Started</a>
+            </div>
+
+            <div class="service-card">
+                <h3>Business Websites</h3>
+                <p>Professional websites to help your business grow.</p>
+                <a href="#contact" class="service-button">Get Started</a>
+            </div>
+
+            <div class="service-card">
+                <h3>E-commerce Websites</h3>
+                <p>Online stores where customers can shop easily.</p>
+                <a href="#contact" class="service-button">Get Started</a>
+            </div>
+
+            <div class="service-card">
+                <h3>Website Maintenance</h3>
+                <p>We keep your website updated and running smoothly.</p>
+                <a href="#contact" class="service-button">Get Started</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio">
+        <h2>Our Recent Work</h2>
+
+        <p>Explore the types of websites we can create for your business.</p>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <h3>Business Website</h3>
+                <p>A professional website for a growing business.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Online Store</h3>
+                <p>An online shop where customers can browse products.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Personal Website</h3>
+                <p>A beautiful website to showcase your personal brand.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials">
+        <h2>What Our Customers Say</h2>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <p>"Wiszzy Web Designs created a beautiful website for my business."</p>
+                <h3>Happy Customer</h3>
+            </div>
+
+            <div class="service-card">
+                <p>"Professional service and a great experience."</p>
+                <h3>Satisfied Customer</h3>
+            </div>
+
+            <div class="service-card">
+                <p>"My business now has a professional online presence."</p>
+                <h3>Business Owner</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Have a project in mind? Send us a message!</p>
+
+        <a href="https://wa.me/2347067000419"
+           class="whatsapp-button"
+           target="_blank"
+           rel="noopener noreferrer">
+            Chat with Us on WhatsApp
+        </a>
+
+        <form id="contact-form">
+
+            <label for="customer_name">Your Name</label>
+            <input type="text" id="customer_name" required>
+
+            <label for="customer_email">Your Email</label>
+            <input type="email" id="customer_email" required>
+
+            <label for="customer_message">Your Message</label>
+            <textarea id="customer_message" rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+            <p id="form-status"></p>
+
+        </form>
+
+        <h2>Ready to Grow Your Business Online?</h2>
+
+        <p>Let us build a professional website for your business.</p>
+
+        <img src="images/image.webp" alt="Wiszzy Web Designs">
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Wiszzy Web Designs</h3>
+
+        <p>Creating beautiful and professional websites for your business.</p>
+
+        <h4>Quick Links</h4>
+
+        <p>
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#services">Services</a> |
+            <a href="#portfolio">Portfolio</a> |
+            <a href="#testimonials">Testimonials</a> |
+            <a href="#contact">Contact</a>
+        </p>
+
+        <h4>Contact Us</h4>
+
+        <p>
+            Email:
+            <a href="mailto:wiszzybanty@gmail.com">
+                wiszzybanty@gmail.com
+            </a>
+        </p>
+
+        <p>
+            WhatsApp:
+            <a href="https://wa.me/2347067000419" target="_blank" rel="noopener noreferrer">
+                Chat with Us
+            </a>
+        </p>
+
+        <p>&copy; 2026 Wiszzy Web Designs. All rights reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
+
